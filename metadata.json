@@ -1,0 +1,6 @@
+{
+  "name": "StockFlow Retail IMS",
+  "description": "ระบบจัดการสต็อกและคลังสินค้าสำหรับธุรกิจค้าปลีก พร้อมแจ้งเตือนสินค้าใกล้หมด จำลองสแกนบาร์โค้ด และบันทึกประวัติการรับเข้า-เบิกออกแบบเรียลไทม์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
